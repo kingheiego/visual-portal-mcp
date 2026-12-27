@@ -1,0 +1,11 @@
+interface:
+  display_name: "Visual Portal"
+  short_description: "Find visual references and combine prompt layers"
+  default_prompt: "Use $visual-portal to compare three camera techniques and combine selected prompt layers."
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "visual-portal"
+      description: "Public visual reference library"
+      transport: "streamable_http"
+      url: "https://ego-011-visual-portal.egow.workers.dev/mcp"
